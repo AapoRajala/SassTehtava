@@ -3,7 +3,7 @@
 - Väreille määritetty muuttujat`$primary-color`, `$secondary-color`, `$text-color`
 
 
-## 7. Määritetyt komponentit
+## Määritetyt komponentit
 - `.btn` - perusnappi
 - `.btn-primary`, `.btn-secondary` - nappivariantit
 - `.hero` - hero-osio gradientilla
