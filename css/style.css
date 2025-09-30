@@ -17,7 +17,7 @@ body {
 }
 
 .site-header {
-  background-color: #3498db;
+  background-color: #121212;
   padding: 20px;
 }
 .site-header .container {
@@ -40,7 +40,7 @@ body {
   color: rgb(181.9539748954, 217.9372384937, 242.0460251046);
 }
 .site-header .logo span {
-  color: yellow;
+  color: rgb(135, 6, 32);
 }
 
 .main-nav {
@@ -68,7 +68,7 @@ body {
 }
 
 .btn {
-  background-color: #3498db;
+  background-color: #e84b39;
   color: white;
   padding: 10px 20px;
   border: none;
@@ -76,10 +76,10 @@ body {
   cursor: pointer;
 }
 .btn:hover {
-  background-color: rgb(33.1380753138, 125.1882845188, 186.8619246862);
+  background-color: #e84b39;
 }
 .btn.btn-primary {
-  background-color: #3498db;
+  background-color: #e84b39;
   color: white;
   padding: 10px 20px;
   border: none;
@@ -87,7 +87,7 @@ body {
   cursor: pointer;
 }
 .btn.btn-primary:hover {
-  background-color: rgb(33.1380753138, 125.1882845188, 186.8619246862);
+  background-color: #e84b39;
 }
 .btn.btn-secondary {
   background-color: #e84b39;
@@ -102,7 +102,7 @@ body {
 }
 
 .hero {
-  background: linear-gradient(45deg, #3498db, #e84b39);
+  background: linear-gradient(45deg, #e84b39);
   padding: 60px 0;
   text-align: center;
 }
@@ -136,7 +136,7 @@ body {
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 .card h3 {
-  color: #3498db;
+  color: #e84b39;
   margin-bottom: 7.5px;
 }
 .card p {
@@ -190,11 +190,11 @@ body {
   color: white;
 }
 .site-footer .social a:hover {
-  color: #3498db;
+  color: #e84b39;
 }
 
 .special-btn {
-  background-color: #3498db;
+  background-color: #e84b39;
   border: 1px solid rgb(25.4560669456, 96.1673640167, 143.5439330544);
 }
 .special-btn:hover {
@@ -202,12 +202,12 @@ body {
 }
 
 h1 {
-  color: rgb(29.2970711297, 110.6778242678, 165.2029288703);
+  color: #e84b39;
   font-family: Georgia, serif;
 }
 
 .link {
-  color: #3498db;
+  color: #e84b39;
 }
 .link:hover {
   color: rgb(25.4560669456, 96.1673640167, 143.5439330544);
